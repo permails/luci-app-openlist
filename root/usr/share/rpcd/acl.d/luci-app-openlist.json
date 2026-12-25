@@ -1,16 +1,20 @@
 {
 	"luci-app-openlist": {
-		"description": "Grant UCI access for luci-app-openlist",
+		"description": "Grant UCI and service control access for luci-app-openlist",
 		"read": {
 			"file": {
 				"/var/run/openlist/log/openlist.log": [ "read" ]
 			},
 			"ubus": {
-				"service": [ "list" ]
+				"service": [ "list" ],
+				"rc": [ "list" ]
 			},
 			"uci": [ "openlist" ]
 		},
 		"write": {
+			"ubus": {
+				"rc": [ "init" ]
+			},
 			"uci": [ "openlist" ]
 		}
 	}

@@ -1,144 +1,272 @@
 msgid ""
 msgstr "Content-Type: text/plain; charset=UTF-8"
 
-#: applications/luci-app-openlist/htdocs/luci-static/resources/view/openlist/config.js:67
-msgid ""
-"A file list/WebDAV program that supports multiple storages, powered by Gin "
-"and Solidjs."
+msgid "%d lines"
 msgstr ""
 
-#: applications/luci-app-openlist/htdocs/luci-static/resources/view/openlist/config.js:119
-msgid ""
-"Allow connection even if the remote TLS certificate is invalid (<strong>not "
-"recommended</strong>)."
+msgid "%s MB / %s days"
 msgstr ""
 
-#: applications/luci-app-openlist/htdocs/luci-static/resources/view/openlist/config.js:118
+msgid "%s failed: %s"
+msgstr ""
+
+msgid "%s succeeded."
+msgstr ""
+
+msgid "%s..."
+msgstr ""
+
+msgid "0 lines"
+msgstr ""
+
+msgid "All Levels"
+msgstr ""
+
 msgid "Allow insecure connection"
 msgstr ""
 
-#: applications/luci-app-openlist/htdocs/luci-static/resources/view/openlist/config.js:81
-#: applications/luci-app-openlist/htdocs/luci-static/resources/view/openlist/log.js:32
-msgid "Collecting data..."
+msgid "Bottom"
 msgstr ""
 
-#: applications/luci-app-openlist/htdocs/luci-static/resources/view/openlist/config.js:68
-msgid "Default webUI/WebDAV login username is %s and password is %s."
+msgid "Checking..."
 msgstr ""
 
-#: applications/luci-app-openlist/htdocs/luci-static/resources/view/openlist/config.js:87
-msgid "Enable"
+msgid "Configure listening address, port, session timeout, and TLS policy."
 msgstr ""
 
-#: applications/luci-app-openlist/htdocs/luci-static/resources/view/openlist/config.js:121
+msgid "Control file logging and automatic log rotation."
+msgstr ""
+
+msgid "Days to retain rotated log files."
+msgstr ""
+
+msgid "Debug"
+msgstr ""
+
+msgid "Default credentials:"
+msgstr ""
+
 msgid "Enable logging"
 msgstr ""
 
-#: applications/luci-app-openlist/htdocs/luci-static/resources/view/openlist/config.js:99
+msgid "Enabled in config"
+msgstr ""
+
+msgid "Error"
+msgstr ""
+
 msgid "Expecting: %s"
 msgstr ""
 
-#: applications/luci-app-openlist/root/usr/share/rpcd/acl.d/luci-app-openlist.json:3
-msgid "Grant UCI access for luci-app-openlist"
+msgid "Failed to query service status. Retrying automatically."
 msgstr ""
 
-#: applications/luci-app-openlist/htdocs/luci-static/resources/view/openlist/config.js:91
+msgid "Failed to read log file."
+msgstr ""
+
+msgid "Failed to read log: %s"
+msgstr ""
+
+msgid "Failed to refresh log."
+msgstr ""
+
+msgid "Filtered from %d total lines."
+msgstr ""
+
+msgid "Grant UCI and service control access for luci-app-openlist"
+msgstr ""
+
+msgid "HTTP"
+msgstr ""
+
+msgid "Hours before login session expires."
+msgstr ""
+
+msgid "Info"
+msgstr ""
+
+msgid "Listen Port"
+msgstr ""
+
 msgid "Listen address"
 msgstr ""
 
-#: applications/luci-app-openlist/htdocs/luci-static/resources/view/openlist/config.js:104
 msgid "Listen port"
 msgstr ""
 
-#: applications/luci-app-openlist/htdocs/luci-static/resources/view/openlist/log.js:30
-msgid "Loading..."
-msgstr ""
-
-#: applications/luci-app-openlist/root/usr/share/luci/menu.d/luci-app-openlist.json:21
 msgid "Log"
 msgstr ""
 
-#: applications/luci-app-openlist/htdocs/luci-static/resources/view/openlist/log.js:48
 msgid "Log file does not exist."
 msgstr ""
 
-#: applications/luci-app-openlist/htdocs/luci-static/resources/view/openlist/log.js:39
+msgid "Log file not created yet."
+msgstr ""
+
 msgid "Log is empty."
 msgstr ""
 
-#: applications/luci-app-openlist/htdocs/luci-static/resources/view/openlist/config.js:108
+msgid "Log level filter"
+msgstr ""
+
+msgid "Log refreshed."
+msgstr ""
+
+msgid "Logging"
+msgstr ""
+
+msgid "Logging disabled"
+msgstr ""
+
+msgid "Logging enabled"
+msgstr ""
+
 msgid "Login expiration time"
 msgstr ""
 
-#: applications/luci-app-openlist/htdocs/luci-static/resources/view/openlist/config.js:113
 msgid "Max connections"
 msgstr ""
 
-#: applications/luci-app-openlist/htdocs/luci-static/resources/view/openlist/config.js:136
 msgid "Max log age"
 msgstr ""
 
-#: applications/luci-app-openlist/htdocs/luci-static/resources/view/openlist/config.js:130
 msgid "Max log backups"
 msgstr ""
 
-#: applications/luci-app-openlist/htdocs/luci-static/resources/view/openlist/config.js:124
 msgid "Max log size"
 msgstr ""
 
-#: applications/luci-app-openlist/htdocs/luci-static/resources/view/openlist/config.js:36
-msgid "NOT RUNNING"
+msgid "Maximum concurrent connections (0 for unlimited)."
 msgstr ""
 
-#: applications/luci-app-openlist/htdocs/luci-static/resources/view/openlist/config.js:33
+msgid "Maximum size in MB before rotation."
+msgstr ""
+
+msgid "Multi-storage file list and WebDAV server."
+msgstr ""
+
+msgid "Network & Access"
+msgstr ""
+
+msgid "No file logs written"
+msgstr ""
+
+msgid "No log entries."
+msgstr ""
+
+msgid "No matching log entries."
+msgstr ""
+
+msgid "Number of rotated log files to keep."
+msgstr ""
+
+msgid "Off"
+msgstr ""
+
+msgid "On"
+msgstr ""
+
 msgid "Open Web Interface"
 msgstr ""
 
-#: applications/luci-app-openlist/htdocs/luci-static/resources/view/openlist/config.js:34
-#: applications/luci-app-openlist/htdocs/luci-static/resources/view/openlist/config.js:36
-#: applications/luci-app-openlist/htdocs/luci-static/resources/view/openlist/config.js:66
-#: applications/luci-app-openlist/root/usr/share/luci/menu.d/luci-app-openlist.json:3
 msgid "OpenList"
 msgstr ""
 
-#: applications/luci-app-openlist/htdocs/luci-static/resources/view/openlist/config.js:34
-msgid "RUNNING"
+msgid "OpenList is running normally on %s:%s."
 msgstr ""
 
-#: applications/luci-app-openlist/htdocs/luci-static/resources/view/openlist/log.js:65
+msgid "Refresh"
+msgstr ""
+
 msgid "Refresh every %s seconds."
 msgstr ""
 
-#: applications/luci-app-openlist/root/usr/share/luci/menu.d/luci-app-openlist.json:13
+msgid "Restart"
+msgstr ""
+
+msgid "Restarting service"
+msgstr ""
+
+msgid "Retrying in background"
+msgstr ""
+
+msgid "Running"
+msgstr ""
+
+msgid "Search keyword..."
+msgstr ""
+
+msgid "Service"
+msgstr ""
+
+msgid "Service Log"
+msgstr ""
+
+msgid "Service Status"
+msgstr ""
+
+msgid "Service disabled"
+msgstr ""
+
+msgid "Service is enabled but currently stopped. Check settings or logs."
+msgstr ""
+
+msgid "Service is running, but insecure TLS verification bypass is enabled."
+msgstr ""
+
+msgid "Service is stopped. Click Start Service to run."
+msgstr ""
+
+msgid "Session timeout: %s h"
+msgstr ""
+
 msgid "Settings"
 msgstr ""
 
-#: applications/luci-app-openlist/htdocs/luci-static/resources/view/openlist/config.js:137
-msgid "The maximum days of the log file to retain."
+msgid "Showing all entries."
 msgstr ""
 
-#: applications/luci-app-openlist/htdocs/luci-static/resources/view/openlist/config.js:114
-msgid ""
-"The maximum number of concurrent connections at the same time (0 = "
-"unlimited)."
+msgid "Skip remote TLS certificate verification (not recommended)."
 msgstr ""
 
-#: applications/luci-app-openlist/htdocs/luci-static/resources/view/openlist/config.js:131
-msgid "The maximum number of old log files to retain."
+msgid "Start Service"
 msgstr ""
 
-#: applications/luci-app-openlist/htdocs/luci-static/resources/view/openlist/config.js:125
-msgid "The maximum size in megabytes of the log file before it gets rotated."
+msgid "Start requested, but service is not running. Check settings or logs."
 msgstr ""
 
-#: applications/luci-app-openlist/htdocs/luci-static/resources/view/openlist/log.js:52
-msgid "Unknown error: %s"
+msgid "Starting service"
 msgstr ""
 
-#: applications/luci-app-openlist/htdocs/luci-static/resources/view/openlist/config.js:109
-msgid "User login expiration time (in hours)."
+msgid "Status unavailable"
 msgstr ""
 
-#: applications/luci-app-openlist/htdocs/luci-static/resources/view/openlist/config.js:99
+msgid "Stop Service"
+msgstr ""
+
+msgid "Stopped"
+msgstr ""
+
+msgid "Stopping service"
+msgstr ""
+
+msgid "Top"
+msgstr ""
+
+msgid "Trace"
+msgstr ""
+
+msgid "Unknown"
+msgstr ""
+
+msgid "Unknown error"
+msgstr ""
+
+msgid "View runtime logs and filter messages by severity or keyword."
+msgstr ""
+
+msgid "Warning"
+msgstr ""
+
 msgid "valid IP address"
 msgstr ""

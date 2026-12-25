@@ -1,155 +1,278 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: PACKAGE VERSION\n"
-"PO-Revision-Date: 2026-03-06 07:15+0000\n"
-"Last-Translator: nKsyn <e.nksyn@gmail.com>\n"
-"Language-Team: Chinese (Simplified Han script) <https://hosted.weblate.org/"
-"projects/openwrt/luciapplicationsopenlist/zh_Hans/>\n"
+"Project-Id-Version: luci-app-openlist\n"
 "Language: zh_Hans\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 5.17-dev\n"
 
-#: applications/luci-app-openlist/htdocs/luci-static/resources/view/openlist/config.js:67
-msgid ""
-"A file list/WebDAV program that supports multiple storages, powered by Gin "
-"and Solidjs."
-msgstr "一个支持多存储的 文件列表/WebDAV 程序，基于 Gin 和 Solidjs。"
+msgid "%d lines"
+msgstr "%d 行"
 
-#: applications/luci-app-openlist/htdocs/luci-static/resources/view/openlist/config.js:119
-msgid ""
-"Allow connection even if the remote TLS certificate is invalid (<strong>not "
-"recommended</strong>)."
-msgstr "即使远程 TLS 证书无效，也允许连接（<strong>不推荐</strong>）。"
+msgid "%s MB / %s days"
+msgstr "%s MB / %s 天"
 
-#: applications/luci-app-openlist/htdocs/luci-static/resources/view/openlist/config.js:118
+msgid "%s failed: %s"
+msgstr "%s失败：%s"
+
+msgid "%s succeeded."
+msgstr "%s成功。"
+
+msgid "%s..."
+msgstr "正在%s..."
+
+msgid "0 lines"
+msgstr "0 行"
+
+msgid "All Levels"
+msgstr "全部级别"
+
 msgid "Allow insecure connection"
 msgstr "允许不安全连接"
 
-#: applications/luci-app-openlist/htdocs/luci-static/resources/view/openlist/config.js:81
-#: applications/luci-app-openlist/htdocs/luci-static/resources/view/openlist/log.js:32
-msgid "Collecting data..."
-msgstr "收集数据中..."
+msgid "Bottom"
+msgstr "置底"
 
-#: applications/luci-app-openlist/htdocs/luci-static/resources/view/openlist/config.js:68
-msgid "Default webUI/WebDAV login username is %s and password is %s."
-msgstr "默认 webUI/WebDAV 登录用户名 %s 密码 %s。"
+msgid "Checking..."
+msgstr "检测中..."
 
-#: applications/luci-app-openlist/htdocs/luci-static/resources/view/openlist/config.js:87
-msgid "Enable"
-msgstr "启用"
+msgid "Configure listening address, port, session timeout, and TLS policy."
+msgstr "配置监听地址、端口、登录会话有效期与 TLS 策略。"
 
-#: applications/luci-app-openlist/htdocs/luci-static/resources/view/openlist/config.js:121
+msgid "Control file logging and automatic log rotation."
+msgstr "控制文件日志记录与自动轮换策略。"
+
+msgid "Days to retain rotated log files."
+msgstr "轮换日志文件的最长保留天数。"
+
+msgid "Debug"
+msgstr "调试"
+
+msgid "Default credentials:"
+msgstr "默认登录凭据："
+
 msgid "Enable logging"
 msgstr "启用日志"
 
-#: applications/luci-app-openlist/htdocs/luci-static/resources/view/openlist/config.js:99
+msgid "Enabled in config"
+msgstr "配置已启用"
+
+msgid "Error"
+msgstr "错误"
+
 msgid "Expecting: %s"
 msgstr "请输入：%s"
 
-#: applications/luci-app-openlist/root/usr/share/rpcd/acl.d/luci-app-openlist.json:3
-msgid "Grant UCI access for luci-app-openlist"
-msgstr "授予 luci-app-openlist 访问 UCI 配置的权限"
+msgid "Failed to query service status. Retrying automatically."
+msgstr "查询服务状态失败，正在自动重试。"
 
-#: applications/luci-app-openlist/htdocs/luci-static/resources/view/openlist/config.js:91
+msgid "Failed to read log file."
+msgstr "读取日志文件失败。"
+
+msgid "Failed to read log: %s"
+msgstr "读取日志失败：%s"
+
+msgid "Failed to refresh log."
+msgstr "刷新日志失败。"
+
+msgid "Filtered from %d total lines."
+msgstr "已从共 %d 行中筛选。"
+
+msgid "Grant UCI and service control access for luci-app-openlist"
+msgstr "授予 luci-app-openlist 访问 UCI 配置与服务控制的权限"
+
+msgid "HTTP"
+msgstr "HTTP"
+
+msgid "Hours before login session expires."
+msgstr "登录会话过期时间（小时）。"
+
+msgid "Info"
+msgstr "信息"
+
+msgid "Listen Port"
+msgstr "监听端口"
+
 msgid "Listen address"
 msgstr "监听地址"
 
-#: applications/luci-app-openlist/htdocs/luci-static/resources/view/openlist/config.js:104
 msgid "Listen port"
 msgstr "监听端口"
 
-#: applications/luci-app-openlist/htdocs/luci-static/resources/view/openlist/log.js:30
-msgid "Loading..."
-msgstr "正在加载..."
-
-#: applications/luci-app-openlist/root/usr/share/luci/menu.d/luci-app-openlist.json:21
 msgid "Log"
 msgstr "日志"
 
-#: applications/luci-app-openlist/htdocs/luci-static/resources/view/openlist/log.js:48
 msgid "Log file does not exist."
 msgstr "日志文件不存在。"
 
-#: applications/luci-app-openlist/htdocs/luci-static/resources/view/openlist/log.js:39
+msgid "Log file not created yet."
+msgstr "日志文件尚未生成。"
+
 msgid "Log is empty."
 msgstr "日志为空。"
 
-#: applications/luci-app-openlist/htdocs/luci-static/resources/view/openlist/config.js:108
+msgid "Log level filter"
+msgstr "日志级别筛选"
+
+msgid "Log refreshed."
+msgstr "日志已刷新。"
+
+msgid "Logging"
+msgstr "日志记录"
+
+msgid "Logging disabled"
+msgstr "日志已禁用"
+
+msgid "Logging enabled"
+msgstr "日志已启用"
+
 msgid "Login expiration time"
 msgstr "登录过期时间"
 
-#: applications/luci-app-openlist/htdocs/luci-static/resources/view/openlist/config.js:113
 msgid "Max connections"
 msgstr "最大连接数"
 
-#: applications/luci-app-openlist/htdocs/luci-static/resources/view/openlist/config.js:136
 msgid "Max log age"
 msgstr "日志最长保留时间"
 
-#: applications/luci-app-openlist/htdocs/luci-static/resources/view/openlist/config.js:130
 msgid "Max log backups"
 msgstr "日志最大备份数"
 
-#: applications/luci-app-openlist/htdocs/luci-static/resources/view/openlist/config.js:124
 msgid "Max log size"
 msgstr "日志最大大小"
 
-#: applications/luci-app-openlist/htdocs/luci-static/resources/view/openlist/config.js:36
-msgid "NOT RUNNING"
-msgstr "未在运行"
+msgid "Maximum concurrent connections (0 for unlimited)."
+msgstr "允许的最大并发连接数（0 表示不限制）。"
 
-#: applications/luci-app-openlist/htdocs/luci-static/resources/view/openlist/config.js:33
+msgid "Maximum size in MB before rotation."
+msgstr "日志文件轮换前上限（MB）。"
+
+msgid "Multi-storage file list and WebDAV server."
+msgstr "支持多存储的文件列表与 WebDAV 服务。"
+
+msgid "Network & Access"
+msgstr "网络与访问"
+
+msgid "No file logs written"
+msgstr "未写入文件日志"
+
+msgid "No log entries."
+msgstr "暂无日志条目。"
+
+msgid "No matching log entries."
+msgstr "没有匹配的日志条目。"
+
+msgid "Number of rotated log files to keep."
+msgstr "保留的旧日志文件数量。"
+
+msgid "Off"
+msgstr "关闭"
+
+msgid "On"
+msgstr "开启"
+
 msgid "Open Web Interface"
 msgstr "打开 Web 界面"
 
-#: applications/luci-app-openlist/htdocs/luci-static/resources/view/openlist/config.js:34
-#: applications/luci-app-openlist/htdocs/luci-static/resources/view/openlist/config.js:36
-#: applications/luci-app-openlist/htdocs/luci-static/resources/view/openlist/config.js:66
-#: applications/luci-app-openlist/root/usr/share/luci/menu.d/luci-app-openlist.json:3
 msgid "OpenList"
 msgstr "聚合网盘"
 
-#: applications/luci-app-openlist/htdocs/luci-static/resources/view/openlist/config.js:34
-msgid "RUNNING"
+msgid "OpenList is running normally on %s:%s."
+msgstr "聚合网盘正在 %s:%s 正常运行。"
+
+msgid "Refresh"
+msgstr "刷新"
+
+msgid "Refresh every %s seconds."
+msgstr "每 %s 秒自动刷新。"
+
+msgid "Restart"
+msgstr "重启"
+
+msgid "Restarting service"
+msgstr "重启服务"
+
+msgid "Retrying in background"
+msgstr "正在后台重试"
+
+msgid "Running"
 msgstr "运行中"
 
-#: applications/luci-app-openlist/htdocs/luci-static/resources/view/openlist/log.js:65
-msgid "Refresh every %s seconds."
-msgstr "每 %s 秒刷新。"
+msgid "Search keyword..."
+msgstr "搜索关键词..."
 
-#: applications/luci-app-openlist/root/usr/share/luci/menu.d/luci-app-openlist.json:13
+msgid "Service"
+msgstr "服务"
+
+msgid "Service Log"
+msgstr "服务日志"
+
+msgid "Service Status"
+msgstr "服务状态"
+
+msgid "Service disabled"
+msgstr "服务已禁用"
+
+msgid "Service is enabled but currently stopped. Check settings or logs."
+msgstr "服务已启用但当前已停止，请检查设置或日志。"
+
+msgid "Service is running, but insecure TLS verification bypass is enabled."
+msgstr "服务运行中，但已开启跳过远程 TLS 证书校验（不推荐）。"
+
+msgid "Service is stopped. Click Start Service to run."
+msgstr "服务已停止，点击「启动服务」即可开启。"
+
+msgid "Session timeout: %s h"
+msgstr "会话有效期：%s 小时"
+
 msgid "Settings"
 msgstr "设置"
 
-#: applications/luci-app-openlist/htdocs/luci-static/resources/view/openlist/config.js:137
-msgid "The maximum days of the log file to retain."
-msgstr "日志文件的最长保存天数。"
+msgid "Showing all entries."
+msgstr "显示全部条目。"
 
-#: applications/luci-app-openlist/htdocs/luci-static/resources/view/openlist/config.js:114
-msgid ""
-"The maximum number of concurrent connections at the same time (0 = "
-"unlimited)."
-msgstr "允许的最大并发连接数（0 = 不限制）。"
+msgid "Skip remote TLS certificate verification (not recommended)."
+msgstr "跳过远程 TLS 证书校验（不推荐）。"
 
-#: applications/luci-app-openlist/htdocs/luci-static/resources/view/openlist/config.js:131
-msgid "The maximum number of old log files to retain."
-msgstr "要保留的最大旧日志文件数量。"
+msgid "Start Service"
+msgstr "启动服务"
 
-#: applications/luci-app-openlist/htdocs/luci-static/resources/view/openlist/config.js:125
-msgid "The maximum size in megabytes of the log file before it gets rotated."
-msgstr "轮换前的最大日志大小（单位：MB）。"
+msgid "Start requested, but service is not running. Check settings or logs."
+msgstr "已请求启动，但服务未运行，请检查设置或日志。"
 
-#: applications/luci-app-openlist/htdocs/luci-static/resources/view/openlist/log.js:52
-msgid "Unknown error: %s"
-msgstr "未知错误：%s"
+msgid "Starting service"
+msgstr "启动服务"
 
-#: applications/luci-app-openlist/htdocs/luci-static/resources/view/openlist/config.js:109
-msgid "User login expiration time (in hours)."
-msgstr "用户登录过期时间（单位：小时）。"
+msgid "Status unavailable"
+msgstr "状态暂不可用"
 
-#: applications/luci-app-openlist/htdocs/luci-static/resources/view/openlist/config.js:99
+msgid "Stop Service"
+msgstr "停止服务"
+
+msgid "Stopped"
+msgstr "已停止"
+
+msgid "Stopping service"
+msgstr "停止服务"
+
+msgid "Top"
+msgstr "置顶"
+
+msgid "Trace"
+msgstr "跟踪"
+
+msgid "Unknown"
+msgstr "未知"
+
+msgid "Unknown error"
+msgstr "未知错误"
+
+msgid "View runtime logs and filter messages by severity or keyword."
+msgstr "查看运行日志，并按级别或关键词筛选消息。"
+
+msgid "Warning"
+msgstr "警告"
+
 msgid "valid IP address"
 msgstr "有效 IP 地址"
